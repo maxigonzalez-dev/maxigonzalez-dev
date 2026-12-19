@@ -24,10 +24,10 @@ Los proyectos son de clientes bajo acuerdos de confidencialidad, por eso los des
 
 ## 🚀 Proyectos personales y académicos
 
-### [TPI-DAO — Sistema de préstamos interbibliotecarios](https://github.com/Maximiliano018/TPI-DAO)
+### [TPI-DAO — Sistema de préstamos interbibliotecarios](https://github.com/maxigonzalez-dev/TPI-DAO)
 Red de bibliotecas con sedes: socios, catálogo, préstamos, reservas, multas y préstamos entre sedes con remitos y trazabilidad.
 Python · FastAPI · PostgreSQL · React · Docker · patrones State, Factory y Strategy · CI con GitHub Actions.
 
-### [TPI-DDS](https://github.com/Maximiliano018/TPI-DDS)
+### [TPI-DDS](https://github.com/maxigonzalez-dev/TPI-DDS)
 Sistema de gestión de usuarios, artículos y categorías, hecho para la materia Desarrollo de Software (UTN FRC).
 Node.js · Express · Sequelize · SQLite · autenticación y autorización con JWT · React · Vite · React Router · React Hook Form · Axios · Bootstrap.
